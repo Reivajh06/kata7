@@ -1,0 +1,28 @@
+name: Delivery
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Uploading code
+        uses: actions/checkout@v4
+
+      - name: Installing Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Building and testing
+        run: mvn package
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: target/*.jar
