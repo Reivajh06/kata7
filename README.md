@@ -27,7 +27,7 @@ Three GitHub Actions workflows that build, deliver, and keep alive a Java applic
 | 1 | [Objective](#objective) | 6 | [Project structure](#project-structure) |
 | 2 | [The application under automation](#the-application-under-automation) | 7 | [Repetition history](#repetition-history) |
 | 3 | [The three workflows](#the-three-workflows) | 8 | [Current scope and limitations](#current-scope-and-limitations) |
-| 4 | [How the workflows fit together](#how-the-workflows-fit-together) | 9 | [Explanatory video](#explanatory-video) |
+| 4 | [How the workflows fit together](#how-the-workflows-fit-together) |  | |
 | 5 | [Build and run locally](#build-and-run-locally) | | |
 
 ---
@@ -200,21 +200,5 @@ Repetition 1 is tagged as [`v1.0.0`](https://github.com/Reivajh06/kata7/tree/v1.
 - **Weak smoke test:** the smoke test only fails if `Main` throws. If the API answered with zero seisms, the run would still pass.
 - **Scheduled runs can pause:** GitHub disables scheduled workflows in repositories with no activity for 60 days, and scheduled runs only use the workflow file on the default branch.
 - **Repeated build in delivery:** the delivery workflow builds and tests the code again instead of reusing the CI build of the same commit.
-
-<p align="right"><a href="#kata-7--devops-with-github-actions">↑ Back to top</a></p>
-
-## Explanatory video
-
-> [!WARNING]
-> **Video link: pending publication.** The video link must be added here before final submission.
-
-The video should cover:
-
-- [ ] Why the Kata 3 application was reused
-- [ ] The structure of a workflow: triggers, jobs, and steps
-- [ ] A CI run on push, and a failing run
-- [ ] Pushing a tag and the resulting GitHub Release with the jar
-- [ ] Running the maintenance workflow manually and its uploaded artifact
-- [ ] The repetition process and the tags
 
 <p align="right"><a href="#kata-7--devops-with-github-actions">↑ Back to top</a></p>
