@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Uploading code
+        uses: actions/checkout@v4
+
+      - name: Installing Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Building
+        uses: mvn package
+
+      - name: Testing
+        uses: mvn install
