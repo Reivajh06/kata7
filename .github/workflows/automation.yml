@@ -15,10 +15,10 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: '25'
+          java-version: '21'
 
       - name: Building
-        uses: mvn package
+        run: mvn package
 
       - name: Testing
-        uses: mvn install
+        run: mvn install
