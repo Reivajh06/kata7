@@ -1,4 +1,4 @@
-package reivajh06.kata3;
+package reivajh06.kata7;
 
 import java.io.IOException;
 import java.io.InputStream;

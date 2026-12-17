@@ -1,13 +1,11 @@
-package reivajh06.kata3.sources;
+package reivajh06.kata7.sources;
 
 import com.sun.net.httpserver.HttpServer;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
-import reivajh06.kata3.Fixtures;
+import reivajh06.kata7.Fixtures;
 import reivajh06.kata7.exceptions.SeismSourceException;
 import reivajh06.kata7.schemas.SeismSchema;
-import reivajh06.kata7.sources.RequestConfiguration;
-import reivajh06.kata7.sources.USGSSource;
 
 import java.io.IOException;
 import java.io.OutputStream;

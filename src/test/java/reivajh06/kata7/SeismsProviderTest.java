@@ -1,9 +1,6 @@
-package reivajh06.kata3;
+package reivajh06.kata7;
 
 import org.junit.jupiter.api.Test;
-import reivajh06.kata7.JsonHandler;
-import reivajh06.kata7.ProviderResult;
-import reivajh06.kata7.SeismsProvider;
 import reivajh06.kata7.domain.model.Seism;
 import reivajh06.kata7.schemas.SeismSchema;
 import reivajh06.kata7.sources.RequestConfiguration;

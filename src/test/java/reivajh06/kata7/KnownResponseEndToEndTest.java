@@ -1,12 +1,10 @@
-package reivajh06.kata3;
+package reivajh06.kata7;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
 import com.sun.net.httpserver.HttpServer;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
-import reivajh06.kata7.ProviderResult;
-import reivajh06.kata7.SeismsProvider;
 import reivajh06.kata7.sources.RequestConfiguration;
 import reivajh06.kata7.sources.USGSSource;
 import reivajh06.kata7.writers.FileSeismWriter;

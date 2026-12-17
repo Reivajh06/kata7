@@ -1,17 +1,14 @@
-package reivajh06.kata3.sources;
+package reivajh06.kata7.sources;
 
 import com.sun.net.httpserver.HttpServer;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
-import reivajh06.kata3.Fixtures;
+import reivajh06.kata7.Fixtures;
 import reivajh06.kata7.schemas.SeismSchema;
 import reivajh06.kata7.exceptions.SeismSourceConnectionException;
 import reivajh06.kata7.exceptions.SeismSourceException;
-import reivajh06.kata7.sources.Magnitude;
-import reivajh06.kata7.sources.Period;
-import reivajh06.kata7.sources.USGSSource;
 
 import java.io.IOException;
 import java.io.OutputStream;

@@ -1,4 +1,4 @@
-package reivajh06.kata3.writers;
+package reivajh06.kata7.writers;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
@@ -7,7 +7,6 @@ import org.junit.jupiter.api.io.TempDir;
 import reivajh06.kata7.JsonHandler;
 import reivajh06.kata7.domain.model.*;
 import reivajh06.kata7.exceptions.WriterException;
-import reivajh06.kata7.writers.FileSeismWriter;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

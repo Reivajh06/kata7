@@ -1,8 +1,7 @@
-package reivajh06.kata3.domain.model;
+package reivajh06.kata7.domain.model;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
-import reivajh06.kata7.domain.model.SeismicClass;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
