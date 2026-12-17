@@ -1,0 +1,32 @@
+name: Maintenance
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # every Monday 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Uploading code
+        uses: actions/checkout@v4
+
+      - name: Installing Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Building and testing
+        run: mvn -B verify
+
+      # Unit tests use fixtures; this hits the live USGS API to catch external breakage.
+      - name: Smoke test against live USGS API
+        run: mvn -B -q exec:java -Dexec.mainClass=reivajh06.kata7.Main
+
+      - name: Uploading query results
+        uses: actions/upload-artifact@v4
+        with:
+          name: query-results
+          path: temp/query-results.json
